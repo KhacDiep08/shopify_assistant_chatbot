@@ -1,4 +1,4 @@
-# Shopify QA Assistant - Multi-Turn RAG Chatbot
+# Shopify QA Assistant - Multi-Turn RAG Chatbot - This repository COPY from my Intern repo of company organization I did an internship.
 
 A sophisticated AI-powered Shopify Q&A assistant built with **Retrieval-Augmented Generation (RAG)** and multi-turn conversation support. The system uses hybrid search (BM25 + FAISS) for intelligent document retrieval, re-ranking for precision, and Google Gemini 2.5 Flash for natural language generation.
 
